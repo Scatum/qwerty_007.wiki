@@ -1,1 +1,12 @@
-![wron](https://s3.postimg.org/qgnv3y7yb/wronglogin.png)![New Task](https://s3.postimg.org/60897z8ar/create_New_TAsk.png)![Login](https://lh3.googleusercontent.com/PfTc8K89OcXONwp9a4Oe0ahIYsXFf1utK-hkKveHiidLaMZKxPzUlrmBwPHUmlGT3ozUy2JM=w1350-h615)Welcome to the qwerty_007 wiki!
+![New Task](https://s3.postimg.org/60897z8ar/create_New_TAsk.png)![Login](https://lh3.googleusercontent.com/PfTc8K89OcXONwp9a4Oe0ahIYsXFf1utK-hkKveHiidLaMZKxPzUlrmBwPHUmlGT3ozUy2JM=w1350-h615)
+![wrong](https://s3.postimg.org/qgnv3y7yb/wronglogin.png)
+![signup](https://s3.postimg.org/arcq3qqir/signup.png)
+![user view](https://s3.postimg.org/m6978d2v7/user_View.png)
+![user_Show_All_Project](https://s3.postimg.org/7yjijpq6b/user_Show_All_Project.png)
+![user-edit](https://s3.postimg.org/yfs7z0n2b/edit_Task_For_USer.png)
+![admin-edit](https://s3.postimg.org/yr9obs3ib/edit_Task_For_Admin.png)
+![New Task](https://s3.postimg.org/60897z8ar/create_New_TAsk.png)
+![admin_View_Tasks](https://s3.postimg.org/k5e29shc3/admin_View_Tasks.png)
+![admin_View_Developers](https://s3.postimg.org/icb5lgw5f/admin_View_Developers.png)
+![New project](https://s3.postimg.org/n9oq6ky4j/admin_Create_New_Project.png)
+
